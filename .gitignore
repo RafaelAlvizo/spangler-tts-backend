@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Local temp files
+tmp/
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
